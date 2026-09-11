@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Close issues marked as fixed upon a release.
-        uses: nichwall/fixed-pending-release@f929bdec8afdf88a08a3121963670077169c0fe7
+        uses: nichwall/fixed-pending-release@f79914ef64dc1d6e347af7baa8f541876da5487e
         with:
           label: "awaiting release"
           removeLabel: true
