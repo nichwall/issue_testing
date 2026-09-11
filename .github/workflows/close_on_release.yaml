@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Close issues marked as fixed upon a release.
-        uses: gcampbell-msft/fixed-pending-release@0.1.0
+        uses: nichwall/fixed-pending-release@f929bdec8afdf88a08a3121963670077169c0fe7
         with:
           label: "awaiting release"
           removeLabel: true
